@@ -1,15 +1,16 @@
 export const site = {
   name: "Mostafa Kermani Nia",
-  title: "AI/ML Engineer · Applied AI & Data Systems",
+  title: "Backend Engineer at TAPSI · Applied AI & ML Research",
   url: "https://mostafa-kermaninia.github.io",
   email: "mostafakermaninia@gmail.com",
   academicEmail: "kermaninia@ut.ac.ir",
   github: "https://github.com/mostafa-kermaninia",
   linkedin: "https://www.linkedin.com/in/mostafakermaninia/",
   cv: "/assets/download/CV.pdf",
-  updated: "2026-10-15",
+  updated: "2026-12-10",
+  course: "https://maktabkhooneh.org/course/%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D8%B4-%D8%B5%D9%88%D8%AA-%DA%AF%D9%81%D8%AA%D8%A7%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-mk15143",
   description:
-    "Applied AI, visual search, LLM pipelines and data systems — with the product engineering to bring them into the real world.",
+    "Backend engineering at TAPSI, machine learning research at the University of Tehran, and previous work in applied AI, retrieval, data pipelines and product engineering.",
 };
 
 export const projects = [
@@ -53,7 +54,7 @@ export const projects = [
       ],
     ],
     outcome:
-      "Historical crawls covered roughly 50,000 posts and 5,000 video candidates. These figures describe processing scope, not the number of successful catalog matches or ingested videos.",
+      "The workflow connected merchant content, SKU extraction, product matching and media delivery. Historical internal crawl logs covered roughly 50,000 posts and 5,000 video candidates; these are processing-scope figures, not verified match or ingestion counts.",
     takeaway:
       "The work connects LLM extraction with the integration, data integrity, and recovery decisions required by a real product.",
   },
@@ -329,6 +330,14 @@ export const projects = [
 
 export const additionalProjects = [
   {
+    name: "Delivery Backend",
+    company: "TAPSI",
+    categories: ["data", "product"],
+    state: "Industry work",
+    description:
+      "Backend services for the delivery domain: Kotlin, Spring Boot, Reactor, gRPC, MongoDB and automated testing. Internal code and architecture are not public.",
+  },
+  {
     name: "Behavioral Intelligence",
     company: "ModAI",
     categories: ["ai", "data"],
@@ -358,18 +367,30 @@ export const additionalProjects = [
 
 export const experience = [
   {
+    company: "TAPSI",
+    context: "Logistics & delivery backend",
+    period: "Nov 2026 — Present",
+    roles: [
+      [
+        "Backend Engineer — Expert",
+        "Nov 2026 — Present",
+        "Backend development in the delivery domain: service APIs, Kotlin, Spring Boot, reactive programming with Project Reactor, gRPC/Protocol Buffers, MongoDB persistence and automated tests.",
+      ],
+    ],
+  },
+  {
     company: "ModAI",
     context: "AI-powered fashion discovery & commerce",
-    period: "Jun 2026 — Present",
+    period: "From Jun 2026",
     roles: [
       [
         "Senior Applied AI & Data Engineer",
-        "Aug 2026 — Present",
+        "From Aug 2026",
         "Video-to-product intelligence, catalog enrichment, and behavioral analytics in development.",
       ],
       [
         "Senior Front-End & Mobile Engineer",
-        "Jun 2026 — Present",
+        "From Jun 2026",
         "Core Web Vitals, commerce UX, and the Android WebView/PWA app released through Cafe Bazaar and Myket.",
       ],
     ],
@@ -377,16 +398,16 @@ export const experience = [
   {
     company: "RamonAI",
     context: "Intelligent commerce & visual search",
-    period: "May 2026 — Present",
+    period: "From May 2026",
     roles: [
       [
         "Applied AI Engineer",
-        "Jul 2026 — Present",
+        "From Jul 2026",
         "Visual retrieval, embeddings, and search-quality evaluation in development.",
       ],
       [
         "Senior Frontend Engineer",
-        "May 2026 — Present",
+        "From May 2026",
         "Responsive SaaS interfaces, navigation, and conversational-commerce flows.",
       ],
     ],
@@ -454,21 +475,21 @@ export const teaching = [
     "Head Teaching Assistant",
     "University of Tehran",
     "Sep 2025 — Sep 2026",
-    "Co-led 20+ TAs supporting 100+ students across statistical learning, ML/DL, SQL, LLMs, and data systems.",
+    "Coordinated a teaching team supporting students across statistical learning, ML/DL, SQL, LLMs, and data systems.",
   ],
   [
     "Probability & Statistics",
     "Head Teaching Assistant",
     "University of Tehran",
     "Jul 2025 — Jun 2026",
-    "Led 33 TAs supporting 180+ students; coordinated assignments, assessment, and academic operations.",
+    "Led a large teaching team, coordinating assignments, assessment, and academic operations.",
   ],
   [
     "Speech & Audio AI",
     "Course Instructor",
     "Maktabkhooneh",
     "Apr 2026 — Present",
-    "A project-based curriculum with 35+ video lessons: DSP, speech ML, ASR, TTS, speaker verification, and an integrated voice-agent project.",
+    "A published project-based curriculum with 35+ video lessons, from DSP and speech ML to ASR, TTS, speaker verification and ORBIT, a local voice agent. As of December 2026, the course was approaching 300 enrollments (instructor-reported, not independently verified).",
   ],
 ];
 
@@ -561,9 +582,9 @@ export const capabilities = [
     "VideoMap · RamonAI · Grantia",
   ],
   [
-    "Data & production systems",
-    "Python, SQL, PostgreSQL, ClickHouse, Elasticsearch, ETL, APIs, and operational workflows.",
-    "VideoMap · Grantia · Behavioral Intelligence",
+    "Backend & data systems",
+    "Kotlin, Spring Boot, Reactor, gRPC, MongoDB, Python, SQL, PostgreSQL, ClickHouse, Elasticsearch and ETL.",
+    "TAPSI · VideoMap · Grantia",
   ],
   [
     "Product engineering & ownership",

@@ -45,7 +45,7 @@ const pages = [
     path: "/about/",
     title: "About",
     description:
-      "AI/ML engineer, researcher, and builder. Explore Mostafa Kermani Nia’s experience in AI, data systems, frontend, and mobile engineering.",
+      "Mostafa Kermani Nia’s experience in backend engineering at TAPSI, applied AI, data systems, product engineering and machine learning research.",
     body: about(),
   },
   ...projects.map((p) => ({
