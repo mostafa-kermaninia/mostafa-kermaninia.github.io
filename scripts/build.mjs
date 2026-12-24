@@ -31,7 +31,7 @@ const pages = [
     path: "/work/",
     title: "Selected work",
     description:
-      "Selected AI systems, retrieval, data engineering, and product work by Mostafa Kermani Nia.",
+      "Selected delivery microservices, AI systems, retrieval, data engineering, and product work by Mostafa Kermani Nia.",
     body: work(),
   },
   {

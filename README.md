@@ -1,6 +1,6 @@
 # Mostafa Kermani Nia — Personal Portfolio
 
-A personal portfolio bringing together selected work in **applied AI, retrieval, data systems, and product engineering**, alongside research and teaching at the University of Tehran.
+A personal portfolio bringing together selected work in **backend engineering at TAPSI, applied AI, retrieval, data systems, and product engineering**, alongside research and teaching at the University of Tehran.
 
 [Visit the website](https://mostafa-kermaninia.github.io/) · [Download my CV](https://mostafa-kermaninia.github.io/assets/download/CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mostafakermaninia/) · [فارسی](README.fa.md)
 

@@ -1,16 +1,16 @@
 export const site = {
   name: "Mostafa Kermani Nia",
-  title: "Backend Engineer at TAPSI · Applied AI & ML Research",
+  title: "Software Engineer at TAPSI · Applied AI & ML Research",
   url: "https://mostafa-kermaninia.github.io",
   email: "mostafakermaninia@gmail.com",
   academicEmail: "kermaninia@ut.ac.ir",
   github: "https://github.com/mostafa-kermaninia",
   linkedin: "https://www.linkedin.com/in/mostafakermaninia/",
   cv: "/assets/download/CV.pdf",
-  updated: "2026-12-10",
+  updated: "2026-12-24",
   course: "https://maktabkhooneh.org/course/%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D8%B4-%D8%B5%D9%88%D8%AA-%DA%AF%D9%81%D8%AA%D8%A7%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-mk15143",
   description:
-    "Backend engineering at TAPSI, machine learning research at the University of Tehran, and previous work in applied AI, retrieval, data pipelines and product engineering.",
+    "On-demand and hyperlocal delivery at TAPSI, machine learning research at the University of Tehran, and previous work in applied AI, retrieval, data pipelines and product engineering.",
 };
 
 export const projects = [
@@ -114,7 +114,7 @@ export const projects = [
     heading: "Matching grants with rules, retrieval, and reasoning.",
     summary:
       "Explainable grant matching, combining eligibility rules with semantic retrieval and LLM reasoning.",
-    role: "AI Software Engineer · Technical leadership",
+    role: "AI Software Engineer & Technical Lead",
     stack: ["Python", "PostgreSQL", "pgvector", "Gemini", "n8n"],
     art: "grantia",
     artTitle: ["MATCH.", "EXPLAIN."],
@@ -253,7 +253,7 @@ export const projects = [
     heading: "From fragmented events to coordinated workflows.",
     summary:
       "AI-assisted extraction, normalization, and operational automation for event information.",
-    role: "AI Software Engineer · Technical leadership",
+    role: "AI Software Engineer & Technical Lead",
     stack: ["Python", "n8n", "PostgreSQL / Supabase", "Gemini"],
     art: "majara",
     artTitle: ["EVENTS.", "ALIGNED."],
@@ -293,7 +293,7 @@ export const projects = [
     heading: "Building games, communities, and the systems behind them.",
     summary:
       "Game systems and backend workflows, technical direction, and distributed-team delivery.",
-    role: "Co-Founder & CEO · Technical leadership",
+    role: "Co-Founder & CEO · Technical Lead · Technical leadership",
     stack: [
       "Telegram Mini Apps",
       "Backend systems",
@@ -330,12 +330,12 @@ export const projects = [
 
 export const additionalProjects = [
   {
-    name: "Delivery Backend",
+    name: "Hyperlocal delivery for merchants",
     company: "TAPSI",
     categories: ["data", "product"],
-    state: "Industry work",
+    state: "In design",
     description:
-      "Backend services for the delivery domain: Kotlin, Spring Boot, Reactor, gRPC, MongoDB and automated testing. Internal code and architecture are not public.",
+      "I’m designing a dedicated microservice so marketplace sellers and local retailers can request a courier on demand for nearby deliveries across product categories.",
   },
   {
     name: "Behavioral Intelligence",
@@ -368,13 +368,13 @@ export const additionalProjects = [
 export const experience = [
   {
     company: "TAPSI",
-    context: "Logistics & delivery backend",
+    context: "On-demand & hyperlocal delivery",
     period: "Nov 2026 — Present",
     roles: [
       [
-        "Backend Engineer — Expert",
+        "Software Engineer — Backend Expert",
         "Nov 2026 — Present",
-        "Backend development in the delivery domain: service APIs, Kotlin, Spring Boot, reactive programming with Project Reactor, gRPC/Protocol Buffers, MongoDB persistence and automated tests.",
+        "I’m designing a microservice for merchants who need on-demand delivery to nearby customers. In the existing Kotlin and Spring Boot service, I trace orders from validation to courier matching and examine how Project Reactor sequences state changes and cache updates around MongoDB commits.",
       ],
     ],
   },
@@ -386,7 +386,7 @@ export const experience = [
       [
         "Senior Applied AI & Data Engineer",
         "From Aug 2026",
-        "Video-to-product intelligence, catalog enrichment, and behavioral analytics in development.",
+        "Built an LLM pipeline to match merchant videos to catalog products. Historical crawls covered about 50,000 posts and 5,000 video candidates. Designing behavioral analytics with ClickHouse, PostgreSQL and Elasticsearch.",
       ],
       [
         "Senior Front-End & Mobile Engineer",
@@ -403,7 +403,7 @@ export const experience = [
       [
         "Applied AI Engineer",
         "From Jul 2026",
-        "Visual retrieval, embeddings, and search-quality evaluation in development.",
+        "Built visual search with image embeddings and Elasticsearch. Developing an LLM evaluation API to flag irrelevant results and unmet demand.",
       ],
       [
         "Senior Frontend Engineer",
@@ -418,7 +418,7 @@ export const experience = [
     period: "Nov 2025 — Jun 2026",
     roles: [
       [
-        "AI Software Engineer · Technical leadership",
+        "AI Software Engineer & Technical Lead",
         "Nov 2025 — Jun 2026",
         "Grant ingestion, explainable matching, React administration, and monitoring tooling.",
       ],
@@ -430,7 +430,7 @@ export const experience = [
     period: "Nov 2025 — Jun 2026",
     roles: [
       [
-        "AI Software Engineer · Technical leadership",
+        "AI Software Engineer & Technical Lead",
         "Nov 2025 — Jun 2026",
         "Python/n8n ETL, extraction, validation, orchestration, and application integration.",
       ],
@@ -442,7 +442,7 @@ export const experience = [
     period: "Apr 2025 — Sep 2026",
     roles: [
       [
-        "Co-Founder & CEO",
+        "Co-Founder & CEO · Technical Lead",
         "Apr 2025 — Sep 2026",
         "Product strategy, technical leadership, gameplay systems, backend work, and distributed-team coordination.",
       ],
@@ -454,7 +454,7 @@ export const experience = [
     period: "Nov 2025 — Jun 2026",
     roles: [
       [
-        "Full-Stack Engineer",
+        "Full-Stack Engineer · Backend Developer",
         "Nov 2025 — Jun 2026",
         "Frontend and application logic, transaction verification, wallet authentication, and payment/reward reliability.",
       ],
@@ -583,7 +583,7 @@ export const capabilities = [
   ],
   [
     "Backend & data systems",
-    "Kotlin, Spring Boot, Reactor, gRPC, MongoDB, Python, SQL, PostgreSQL, ClickHouse, Elasticsearch and ETL.",
+    "Kotlin, Spring Boot, Project Reactor, microservices, gRPC, MongoDB, Python, SQL, PostgreSQL, ClickHouse, Elasticsearch and ETL.",
     "TAPSI · VideoMap · Grantia",
   ],
   [
