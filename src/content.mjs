@@ -1,6 +1,6 @@
 export const site = {
   name: "Mostafa Kermani Nia",
-  title: "Software Engineer at TAPSI · Applied AI & ML Research",
+  title: "Software Engineer at TAPSI · ML Head TA at UT",
   url: "https://mostafa-kermaninia.github.io",
   email: "mostafakermaninia@gmail.com",
   academicEmail: "kermaninia@ut.ac.ir",
@@ -10,7 +10,7 @@ export const site = {
   updated: "2026-12-24",
   course: "https://maktabkhooneh.org/course/%D9%BE%D8%B1%D8%AF%D8%A7%D8%B2%D8%B4-%D8%B5%D9%88%D8%AA-%DA%AF%D9%81%D8%AA%D8%A7%D8%B1-%D9%BE%D8%A7%DB%8C%D8%AA%D9%88%D9%86-mk15143",
   description:
-    "On-demand and hyperlocal delivery at TAPSI, machine learning research at the University of Tehran, and previous work in applied AI, retrieval, data pipelines and product engineering.",
+    "Backend engineering for Business Solutions (B2B) at TAPSI, machine learning research at the University of Tehran, and previous work in applied AI, retrieval, data pipelines and product engineering.",
 };
 
 export const projects = [
@@ -330,12 +330,12 @@ export const projects = [
 
 export const additionalProjects = [
   {
-    name: "Hyperlocal delivery for merchants",
+    name: "Delivery for B2B partners",
     company: "TAPSI",
     categories: ["data", "product"],
     state: "In design",
     description:
-      "I’m designing a dedicated microservice so marketplace sellers and local retailers can request a courier on demand for nearby deliveries across product categories.",
+      "On TAPSI’s Business Solutions team, I’m designing a microservice that combines on-demand courier requests with hyperlocal delivery for marketplace sellers and retailers.",
   },
   {
     name: "Behavioral Intelligence",
@@ -368,13 +368,13 @@ export const additionalProjects = [
 export const experience = [
   {
     company: "TAPSI",
-    context: "On-demand & hyperlocal delivery",
+    context: "Business Solutions (B2B)",
     period: "Nov 2026 — Present",
     roles: [
       [
         "Software Engineer — Backend Expert",
         "Nov 2026 — Present",
-        "I’m designing a microservice for merchants who need on-demand delivery to nearby customers. In the existing Kotlin and Spring Boot service, I trace orders from validation to courier matching and examine how Project Reactor sequences state changes and cache updates around MongoDB commits.",
+        "I’m designing a microservice for new B2B partners that combines on-demand courier requests with hyperlocal delivery to nearby customers. In the existing Kotlin and Spring Boot service, I trace orders from validation to courier matching and examine how Project Reactor sequences state changes and cache updates around MongoDB commits.",
       ],
     ],
   },
